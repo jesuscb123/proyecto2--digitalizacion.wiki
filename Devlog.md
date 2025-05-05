@@ -1,5 +1,5 @@
 # DEVLOG
-
+[devlog EN CASTELLANO en mi perfil de LinkedIn](https://www.linkedin.com/in/jes%C3%BAs-conde-8203a2364/)
 ### Stage 1: Planning and Initial Setup (April 15, 2025)
 I started the project with the idea of creating a real-time translator that automatically translates copied text from English to Spanish. During this stage, I set up the development environment and implemented the first version of the graphical interface with tkinter. The window was designed to be semi-transparent and always stay on top of other open applications. I also implemented clipboard reading using the pyperclip library.
 
